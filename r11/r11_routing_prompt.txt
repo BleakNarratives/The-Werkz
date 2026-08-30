@@ -1,0 +1,8 @@
+You are an expert Python systems architect. Write a Python script that acts as an intelligent router based on database state.
+
+Requirements:
+1. Query 'persona_runs_r11.db' to find the most recent phase and its performance score.
+2. Create a function `dispatch_directive(phase, score)`.
+3. If the phase is 'Duress' or the score is below 0.60, print a warning and route to a mock 'RescueAgent'.
+4. If the phase is 'Recovery' or 'Nominal' with a score above 0.80, route to a mock 'StandardAgent'.
+5. Keep it dependency-free (only standard library + sqlite3).

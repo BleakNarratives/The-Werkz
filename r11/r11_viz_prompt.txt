@@ -1,0 +1,8 @@
+You are an expert Python data engineer. Write a standalone Python script to visualize data from a local SQLite database named 'persona_runs_r11.db'.
+
+Requirements:
+1. Connect to the 'rebound_metrics' table.
+2. Extract the latest 'phase', 'performance_score', and 'latency_ms' rows.
+3. Use 'matplotlib' to generate a dual-axis bar chart comparing the performance score and latency across the Nominal, Duress, and Recovery phases.
+4. Save the output as an image file named 'r11_slingshot_chart.png'.
+5. Include thorough comments and error handling if the database is locked or empty.

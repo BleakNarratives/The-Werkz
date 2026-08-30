@@ -1,0 +1,7 @@
+You are an expert Python data engineer. Write a Python script that scales up an existing testing pipeline.
+
+Requirements:
+1. Import the `ReboundExperiment` class from 'r11_rebound_experiment.py'.
+2. Create a loop that instantiates the class and runs the `execute_pipeline()` method 50 times to simulate a batch test.
+3. Add a random sleep delay between 0.1 and 0.5 seconds between each run.
+4. Add a progress tracker in the terminal (e.g., "Run 12/50 completed").
