@@ -1,0 +1,16 @@
+[Unit]
+Description=SwarmOrch — run one predictive-assessment cycle (probe→orchestrate→dispatch→stitch)
+After=network-online.target
+
+[Service]
+Type=oneshot
+# run.sh is fully idempotent per-cycle: each cycle gets a fresh timestamped
+# cycle id, and dispatched prompts are moved to .sent so nothing double-fires.
+# The vault key source is vault-env (process-local, vaporizes on exit).
+ExecStart=%h/The-Werkz/SwarmOrch/run.sh
+# Hard caps guard the 2.6Gi box: a stuck provider call can't wedge the cycle.
+TimeoutStartSec=300
+Nice=5
+
+[Install]
+WantedBy=default.target

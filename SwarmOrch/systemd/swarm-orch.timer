@@ -1,0 +1,13 @@
+[Unit]
+Description=Run the PAAaS swarm every 15 minutes, catch up after suspend
+
+[Timer]
+# Every 15 minutes (:00, :15, :30, :45). Persistent=true fires any missed
+# run on wake after the Chromebook suspends (mirrors round-engine.timer).
+OnCalendar=*:0/15
+Persistent=true
+# Stagger so multiple micro-services don't all stampede the 2.6Gi box at once.
+RandomizedDelaySec=40
+
+[Install]
+WantedBy=timers.target
