@@ -1,0 +1,28 @@
+# ============================================================================
+# SwarmOrch/.gitignore — keep runtime output OUT of version control.
+#
+# Only the source scripts + the state pointer belong in git. Everything a run
+# produces (scout snapshots, dispatched .sent prompts, provider result JSONs,
+# and assembled FINAL_REPORTs) is volatile telemetry that churns every cycle.
+# Tracking it would (a) bloat the repo with throwaway data and (b) risk
+# committing a captured prompt that contained sensitive content.
+#
+# `master_state.env` is EXCLUDED here on purpose? No — it's tracked (it's the
+# tiny pointer the orchestrator reads). Only the big/output + per-cycle files
+# are ignored below.
+# ============================================================================
+
+# per-cycle dispatched prompts
+agents/*/input_*.sent
+agents/*/input_*.txt
+
+# provider results + assembled reports
+outbox/*
+!outbox/.gitkeep
+
+# scout telemetry snapshots
+scouts/raw_data_*.json
+
+# leftover noise
+*.pyc
+__pycache__/

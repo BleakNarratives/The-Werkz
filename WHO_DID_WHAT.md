@@ -101,3 +101,19 @@
 **Contribution Type:** Workspace Establishment, Coordination Infrastructure, Project Management
 **Impact:** Critical - Enables all multi-agent development in The-Werkz
 **Status:** Phase 1 Complete, Phase 2 Ready
+
+## 2026-08-31 — PAAaS swarm built & verified (Buffy)
+- Built the Predictive-Analytical-Assessments-as-a-Service swarm at
+  ~/The-Werkz/SwarmOrch: run.sh, scouts/scout_probe.sh, orchestrator.sh,
+  agents/agent_processor.sh, stitch_results.sh. All executable, heavy-comment,
+  bash -n clean. Prior session had only created the empty dir skeleton.
+- Agents authenticate through the vault (~/bin/vault-env) and call REAL REST
+  APIs: Groq openai/gpt-oss-120b, Gemini gemini-3.6-flash, Kimi mooonshotai/
+  kimi-k3 via OpenRouter (max_tokens=120 free-tier cap).
+- Live-verified end-to-end: groq + jimi both return real predictive analyses
+  agreeing on the box's swap-thrash/fork-leak freeze risk; stitcher renders
+  outbox/FINAL_REPORT_*.txt.
+- Fixed 3 model-ID bugs during smoke test (Groq needs openai/ prefix; Gemini
+  needs -3.6-flash not the deprecated -2.0-flash; Kimi is kimi-k3 not -free).
+- 🚩 OPEN: Gemini GEMINI_API_KEY is LEAKED per Google (403). Needs rotation
+  before the gemini leg works. Full details in ~/MikeySwarm/state/LAST_SESSION.md.
