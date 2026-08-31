@@ -14,10 +14,11 @@ set -u
 SWARM_ROOT="${SWARM_ROOT:-$HOME/The-Werkz/SwarmOrch}"
 cd "$SWARM_ROOT" || exit 1
 
-echo "== [1/4] scout =="
-bash scouts/scout_probe.sh
+echo "== [0/4] prune stale runtime =="
+bash prune.sh
 
-echo "== [2/4] orchestrate =="
+echo "== [1/4] scout =="
+bash scouts/scout_probe.shecho "== [2/4] orchestrate =="
 bash orchestrator.sh "${1:-}"
 
 echo "== [3/4] dispatch =="
@@ -25,3 +26,5 @@ bash agents/agent_processor.sh
 
 echo "== [4/4] stitch =="
 bash stitch_results.sh
+echo "== [5/5] post-cycle prune =="
+bash prune.sh
