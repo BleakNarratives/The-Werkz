@@ -1,0 +1,14 @@
+[Unit]
+Description=SwarmOrch runtime prune — clear stale outbox/scout files regardless of cycle outcome
+
+[Service]
+Type=oneshot
+# Runs on its OWN clock, so stale runtime files get cleaned even when a
+# predictive cycle fails and run.sh never reaches its prune steps. This is the
+# belt-and-suspenders layer: run.sh also prunes per-cycle, but this guarantees
+# cleanup happens on schedule no matter what.
+ExecStart=%h/The-Werkz/SwarmOrch/prune.sh
+TimeoutStartSec=60
+
+[Install]
+WantedBy=timers.target

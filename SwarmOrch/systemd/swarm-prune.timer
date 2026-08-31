@@ -1,0 +1,13 @@
+[Unit]
+Description=Run swarm runtime prune every 6 hours, catch up after suspend
+
+[Timer]
+# Independent of the cycle timer: prune every 6 hours even if a cycle failed.
+# Persistent=true catches up after the Chromebook wakes from suspend so a
+# long-slept box still gets its cleanup.
+OnBootSec=10min
+OnUnitActiveSec=6h
+Persistent=true
+
+[Install]
+WantedBy=timers.target
