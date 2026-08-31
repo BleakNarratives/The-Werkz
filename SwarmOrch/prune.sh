@@ -15,8 +15,8 @@
 #                JSONs, dispatched .sent prompts) this many days. These are
 #                throwaway — each is regenerated next cycle.
 #   REPORT_DAYS= keep FINAL_REPORT_*.txt summaries this many days. These are
-#                the assembled deliverable, worth keeping a little longer, but
-#                a rolling 14-day window is plenty for review.
+#                the assembled deliverable, worth keeping a little longer; a
+#                rolling 30-day history is the default (tunable).
 #   Anything older than its window is deleted. Files newer are left untouched.
 #
 # SAFETY:
@@ -29,7 +29,7 @@ set -u
 
 SWARM_ROOT="${SWARM_ROOT:-$HOME/The-Werkz/SwarmOrch}"
 RAW_DAYS="${RAW_DAYS:-3}"
-REPORT_DAYS="${REPORT_DAYS:-14}"
+REPORT_DAYS="${REPORT_DAYS:-30}"
 
 # --- cutoffs in seconds for find -mtime ------------------------------
 # find -mtime uses full days (rounds down); +N-1 gives "at least N days old".
