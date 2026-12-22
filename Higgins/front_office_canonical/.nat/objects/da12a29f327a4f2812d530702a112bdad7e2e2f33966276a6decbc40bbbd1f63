@@ -5,7 +5,7 @@
 
 set -euo pipefail
 
-PROJECT_DIR="/storage/ED7B-AD5A/root_2026/moto-2024-sd-r26"
+PROJECT_DIR="/sdcard/root_2026/moto-2024-sd-r26"
 LNBITS_PORT=5000
 LNBITS_LOG="$HOME/lnbits.log"
 CONFIG="$PROJECT_DIR/front_desk_config.json"

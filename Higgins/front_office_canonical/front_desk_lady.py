@@ -11,7 +11,7 @@
 
 # Author: BleakNarratives
 # Filename: front_desk_lady.py
-# Path: /storage/ED7B-AD5A/root_2026/moto-2024-sd-r26/front_desk_lady.py
+# Path: /sdcard/root_2026/moto-2024-sd-r26/front_desk_lady.py
 
 import json
 import os
