@@ -139,7 +139,7 @@ Full command suite with 25+ commands:
 
 ```bash
 # Navigate to the skill
-cd /home/bleaknarratives/The-Werkz/vibe-sync
+cd ~/The-Werkz/vibe-sync
 
 # Install dependencies (one time)
 pip install pyyaml cryptography click psutil
@@ -399,7 +399,7 @@ The MVP **does not** yet include:
 
 1. **Test it now:**
    ```bash
-   cd /home/bleaknarratives/The-Werkz/vibe-sync
+   cd ~/The-Werkz/vibe-sync
    pip install pyyaml cryptography click psutil
    python3 -m vibe_sync sync init
    ```
@@ -461,7 +461,7 @@ The MVP **does not** yet include:
 **Ready for:** User testing and feedback  
 **Next:** Package and distribute as official Vibe skill  
 
-**Location:** `/home/bleaknarratives/The-Werkz/vibe-sync/`  
+**Location:** `~/The-Werkz/vibe-sync/`  
 **Total Size:** ~148 KB on disk  
 **Total Code:** 4,224 lines  
 **Dependencies:** 4 Python packages  

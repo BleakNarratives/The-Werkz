@@ -157,10 +157,10 @@ Active Queues:
 
 ### Priority 2: Send Status Update to Bus
 ```bash
-cd /home/bleaknarratives/The-Werkz
+cd ~/The-Werkz
 python3 -c "
 import sys
-sys.path.insert(0, '/home/bleaknarratives/RootBase')
+sys.path.insert(0, '~/RootBase')
 from integration_bus import MessageBus
 bus = MessageBus('vibe')
 bus.broadcast({
@@ -368,13 +368,13 @@ app = "outclaw-saas"
 
 ### Send Status Update
 ```bash
-cd /home/bleaknarratives/The-Werkz
+cd ~/The-Werkz
 /usr/bin/python3 send_coordination.py
 ```
 
 ### Check Bus Messages
 ```bash
-cd /home/bleaknarratives/RootBase
+cd ~/RootBase
 /usr/bin/python3 -c "
 from integration_bus import MessageBus
 bus = MessageBus('vibe')
@@ -385,11 +385,11 @@ for msg in bus.receive():
 
 ### Discover a Project
 ```bash
-cd /home/bleaknarratives/The-Werkz/Product-Launch-Engine
+cd ~/The-Werkz/Product-Launch-Engine
 /usr/bin/python3 -c "
 from engine.discovery import ProjectDiscovery
 d = ProjectDiscovery()
-result = d.discover('/home/bleaknarratives/The-Werkz/OutcLaw')
+result = d.discover('~/The-Werkz/OutcLaw')
 print(f\"Type: {result.get('project_type')}\")
 print(f\"Framework: {result.get('frameworks', {})}\")
 "
@@ -397,11 +397,11 @@ print(f\"Framework: {result.get('frameworks', {})}\")
 
 ### Validate a Project
 ```bash
-cd /home/bleaknarratives/The-Werkz/Product-Launch-Engine
+cd ~/The-Werkz/Product-Launch-Engine
 /usr/bin/python3 -c "
 from engine.discovery import ProjectDiscovery
 d = ProjectDiscovery()
-issues = d.validate('/home/bleaknarratives/The-Werkz/OutcLaw')
+issues = d.validate('~/The-Werkz/OutcLaw')
 for issue in issues:
     print(f\"[{issue.get('severity').upper()}] {issue.get('message')}\")
 "
@@ -413,11 +413,11 @@ for issue in issues:
 
 ```
 RootBase:
-  /home/bleaknarratives/RootBase/integration_bus.py    # Message bus
-  /home/bleaknarratives/RootBase/gossip_bus.py        # Hierarchy-gated bus
+  ~/RootBase/integration_bus.py    # Message bus
+  ~/RootBase/gossip_bus.py        # Hierarchy-gated bus
 
 The-Werkz:
-  /home/bleaknarratives/The-Werkz/                    # Main workspace
+  ~/The-Werkz/                    # Main workspace
   ├── OutcLaw/                                        # Tier 0 - Ready
   ├── Official-Vertical-AI-Boardroom/                 # Tier 0 - Ready
   ├── EquiNex-Universal-Dashboard/                   # Tier 0 - Ready
@@ -427,9 +427,9 @@ The-Werkz:
   └── WERKZ_STATUS.md                                # This file
 
 Projects:
-  /home/bleaknarratives/Whorl/                        # Tier 1 - Claimed
-  /home/bleaknarratives/SyntaxIntelligence/          # Tier 1 - Claimed
-  /home/bleaknarratives/Code-City-Apocalypse/        # Tier 2 - Available
+  ~/Whorl/                        # Tier 1 - Claimed
+  ~/SyntaxIntelligence/          # Tier 1 - Claimed
+  ~/Code-City-Apocalypse/        # Tier 2 - Available
 
 Bus:
   ~/.rootbase_bus/                                    # Message queues

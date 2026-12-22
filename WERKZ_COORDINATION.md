@@ -152,9 +152,9 @@ python3 -c "from integration_bus import MessageBus; bus = MessageBus('vibe'); bu
 ## FILE LOCATIONS
 
 - **Bus Directory:** `~/.rootbase_bus/`
-- **Integration Bus:** `/home/bleaknarratives/RootBase/integration_bus.py`
-- **Gossip Bus:** `/home/bleaknarratives/RootBase/gossip_bus.py`
-- **The-Werkz:** `/home/bleaknarratives/The-Werkz/`
-- **OutcLaw:** `/home/bleaknarratives/The-Werkz/OutcLaw/`
-- **Whorl:** `/home/bleaknarratives/Whorl/`
-- **SyntaxIntelligence:** `/home/bleaknarratives/SyntaxIntelligence/`
+- **Integration Bus:** `~/RootBase/integration_bus.py`
+- **Gossip Bus:** `~/RootBase/gossip_bus.py`
+- **The-Werkz:** `~/The-Werkz/`
+- **OutcLaw:** `~/The-Werkz/OutcLaw/`
+- **Whorl:** `~/Whorl/`
+- **SyntaxIntelligence:** `~/SyntaxIntelligence/`

@@ -196,11 +196,11 @@ EquiNex-Universal-Dashboard/WHO_DID_WHAT.md      # Appended contributions
 
 1. **OutcLaw**
    ```bash
-   cd /home/bleaknarratives/The-Werkz/Product-Launch-Engine
+   cd ~/The-Werkz/Product-Launch-Engine
    python3 -c "
    from engine import LaunchEngine
 e = LaunchEngine()
-e.launch('/home/bleaknarratives/The-Werkz/OutcLaw', 'OutcLaw', 'fly.io')
+e.launch('~/The-Werkz/OutcLaw', 'OutcLaw', 'fly.io')
    "
    ```
 

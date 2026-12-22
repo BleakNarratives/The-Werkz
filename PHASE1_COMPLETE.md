@@ -413,7 +413,7 @@ app = "product-name"
 
 ### The-Werkz Workspace
 ```
-/home/bleaknarratives/The-Werkz/
+~/The-Werkz/
 ├── OutcLaw/                                    # Tier 0 - Ready
 ├── Official-Vertical-AI-Boardroom/             # Tier 0 - Ready
 ├── EquiNex-Universal-Dashboard/               # Tier 0 - Ready
@@ -437,7 +437,7 @@ app = "product-name"
 
 ### External Projects
 ```
-/home/bleaknarratives/
+~/
 ├── Whorl/                                    # Tier 1 - Claimed
 ├── SyntaxIntelligence/                      # Tier 1 - Claimed
 ├── Code-City-Apocalypse/                    # Tier 2 - Available
@@ -563,10 +563,10 @@ All systems are operational. Ready to proceed with Phase 2.
 
 **Send message to specific agent:**
 ```bash
-cd /home/bleaknarratives/The-Werkz
+cd ~/The-Werkz
 /usr/bin/python3 -c "
 import sys
-sys.path.insert(0, '/home/bleaknarratives/RootBase')
+sys.path.insert(0, '~/RootBase')
 from integration_bus import MessageBus
 bus = MessageBus('vibe')
 bus.send('gemini_agent', {'action': 'ping'}, 'status')
@@ -575,7 +575,7 @@ bus.send('gemini_agent', {'action': 'ping'}, 'status')
 
 **Receive messages:**
 ```bash
-cd /home/bleaknarratives/RootBase
+cd ~/RootBase
 /usr/bin/python3 -c "
 from integration_bus import MessageBus
 bus = MessageBus('vibe')
@@ -586,7 +586,7 @@ for msg in bus.receive():
 
 **Check status:**
 ```bash
-cd /home/bleaknarratives/The-Werkz
+cd ~/The-Werkz
 /usr/bin/python3 send_coordination.py
 ```
 

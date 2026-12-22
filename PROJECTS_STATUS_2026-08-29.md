@@ -145,21 +145,21 @@ GitHub Organization: The-Werkz
 
 ```bash
 # For Product Launch Engine
-cd /home/bleaknarratives/The-Werkz/Product-Launch-Engine
+cd ~/The-Werkz/Product-Launch-Engine
 git init
 git add .
 git commit -m "Initial commit: Complete Product Launch Engine framework (115,797 lines)"
 gh repo create Product-Launch-Engine --public --push --source=.
 
 # For vibe-sync skill
-cd /home/bleaknarratives/The-Werkz/vibe-sync
+cd ~/The-Werkz/vibe-sync
 git init
 git add .
 git commit -m "Initial commit: vibe-sync skill MVP for cross-device Vibe management"
 gh repo create vibe-sync-skill --public --push --source=.
 
 # For The-Werkz coordination hub
-cd /home/bleaknarratives/The-Werkz
+cd ~/The-Werkz
 git init
 git add WERKZ_*.md send_coordination.py update_status.py vault_loader.py
 git commit -m "Initial commit: Multi-agent coordination infrastructure"
@@ -277,7 +277,7 @@ primary = ["mistral:mistral-medium", "groq:llama-3.3-70b", "openrouter:auto"]
 enabled = true
 
 # Local model configuration
-model_path = "/home/bleaknarratives/models/llama-3.2-3b.Q4_K_M.gguf"
+model_path = "~/models/llama-3.2-3b.Q4_K_M.gguf"
 context_length = 4096
 gpu_layers = 32  # Use GPU if available
 threads = 8
@@ -314,9 +314,9 @@ capabilities = [
 
 # Custom commands/aliases
 autoload_commands = {
-    "deploy" = "cd /home/bleaknarratives/The-Werkz && python3 -c 'from Product-Launch-Engine.engine import LaunchEngine; e = LaunchEngine(); e.launch(\"{project}\", \"{product}\", \"fly.io\")'",
-    "status" = "cd /home/bleaknarratives/The-Werkz && python3 update_status.py",
-    "coord" = "cd /home/bleaknarratives/The-Werkz && python3 send_coordination.py"
+    "deploy" = "cd ~/The-Werkz && python3 -c 'from Product-Launch-Engine.engine import LaunchEngine; e = LaunchEngine(); e.launch(\"{project}\", \"{product}\", \"fly.io\")'",
+    "status" = "cd ~/The-Werkz && python3 update_status.py",
+    "coord" = "cd ~/The-Werkz && python3 send_coordination.py"
 }
 
 # Enhanced context

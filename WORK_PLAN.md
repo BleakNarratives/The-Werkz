@@ -464,14 +464,14 @@ Create a reusable engine that can:
 
 ## 📚 REFERENCE FILES
 
-- **Coordination:** `/home/bleaknarratives/The-Werkz/WERKZ_COORDINATION.md`
-- **Bus System:** `/home/bleaknarratives/RootBase/integration_bus.py`
-- **Gossip Bus:** `/home/bleaknarratives/RootBase/gossip_bus.py`
-- **OutcLaw:** `/home/bleaknarratives/The-Werkz/OutcLaw/`
-- **Whorl:** `/home/bleaknarratives/Whorl/`
-- **SyntaxIntelligence:** `/home/bleaknarratives/SyntaxIntelligence/`
+- **Coordination:** `~/The-Werkz/WERKZ_COORDINATION.md`
+- **Bus System:** `~/RootBase/integration_bus.py`
+- **Gossip Bus:** `~/RootBase/gossip_bus.py`
+- **OutcLaw:** `~/The-Werkz/OutcLaw/`
+- **Whorl:** `~/Whorl/`
+- **SyntaxIntelligence:** `~/SyntaxIntelligence/`
 - **Payment System:** (Location TBD - needs discovery)
-- **Vertical AI:** `/home/bleaknarratives/The-Werkz/Official-Vertical-AI-Boardroom/`
+- **Vertical AI:** `~/The-Werkz/Official-Vertical-AI-Boardroom/`
 
 ---
 
